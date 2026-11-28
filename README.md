@@ -6,7 +6,7 @@ Dự án được tái cấu trúc hoàn toàn đồng bộ theo cấu trúc chu
 
 ---
 
-## 📁 Cấu Trúc Thư Mục Chuẩn
+##  Cấu Trúc Thư Mục Chuẩn
 
 ```
 lab4/
@@ -62,7 +62,7 @@ lab4/
 
 ---
 
-## 🚀 Hướng Dẫn Vận Hành
+##  Hướng Dẫn Vận Hành
 
 ### 1. Cài đặt môi trường
 ```bash
@@ -104,7 +104,7 @@ streamlit run demo/app.py
 
 ---
 
-## 📊 Kết Quả Đánh Giá Tổng Hợp
+##  Kết Quả Đánh Giá Tổng Hợp
 
 | Mô hình | RMSE ($1000) ↓ | MAE ($1000) ↓ | MAPE (%) ↓ | R² Score ↑ |
 |---|:---:|:---:|:---:|:---:|
