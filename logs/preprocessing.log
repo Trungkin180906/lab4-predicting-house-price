@@ -1,0 +1,42 @@
+# Nhật ký tiền xử lý dữ liệu (preprocessing.log)
+[13:17:37] [INFO]: Đang tải dữ liệu Boston Housing từ OpenML (name='boston', version=1)...
+[13:17:47] [WARNING]: Không thể tải bằng parser='auto': expected string or bytes-like object, got 'int'. Thử với parser='pandas'...
+[13:17:47] [ERROR]: Lỗi khi tải từ OpenML: expected string or bytes-like object, got 'int'
+[13:18:06] [INFO]: Đọc dữ liệu thô từ: C:\Programming_Language\Machine_learning\lab4\data\raw\BostonHousing_raw.csv
+[13:18:06] [INFO]: ============================================================
+[13:18:06] [INFO]: BẮT ĐẦU QUY TRÌNH TIỀN XỬ LÝ DỮ LIỆU (DATA PREPROCESSING)
+[13:18:06] [INFO]: ============================================================
+[13:18:13] [INFO]: ============================================================
+[13:18:13] [INFO]: BẮT ĐẦU QUY TRÌNH KỸ NGHỆ ĐẶC TRƯNG (FEATURE ENGINEERING)
+[13:18:13] [INFO]: ============================================================
+[13:20:10] [INFO]: ============================================================
+[13:20:10] [INFO]: BẮT ĐẦU QUY TRÌNH TIỀN XỬ LÝ DỮ LIỆU (DATA PREPROCESSING)
+[13:20:10] [INFO]: ============================================================
+[13:21:03] [INFO]: Đang tải dữ liệu Boston Housing từ OpenML (name='boston', version=1)...
+[13:21:03] [WARNING]: Không thể tải bằng parser='auto': expected string or bytes-like object, got 'int'. Thử với parser='pandas'...
+[13:21:03] [ERROR]: Lỗi khi tải từ OpenML: expected string or bytes-like object, got 'int'
+[13:22:04] [INFO]: Đang tải dữ liệu Boston Housing...
+[13:22:05] [INFO]: Đã lưu dữ liệu tại: C:\Programming_Language\Machine_learning\lab4\data\raw\BostonHousing_raw.csv
+[13:22:05] [INFO]: Kích thước: 506 dòng × 14 cột
+[13:22:12] [INFO]: Đọc dữ liệu thô từ: C:\Programming_Language\Machine_learning\lab4\data\raw\BostonHousing_raw.csv
+[13:22:12] [INFO]: ============================================================
+[13:22:12] [INFO]: BẮT ĐẦU QUY TRÌNH TIỀN XỬ LÝ DỮ LIỆU (DATA PREPROCESSING)
+[13:22:12] [INFO]: ============================================================
+[13:22:12] [INFO]: Không có giá trị khuyết (NaN) trong tập dữ liệu.
+[13:22:12] [INFO]: Tổng số mẫu: 506, số đặc trưng: 13
+[13:22:12] [INFO]: Phân chia tập dữ liệu: Train=354 (70%), Valid=76 (15%), Test=76 (15%)
+[13:22:12] [INFO]: Đã lưu train.csv  -> C:\Programming_Language\Machine_learning\lab4\data\processed\train.csv ((354, 14))
+[13:22:12] [INFO]: Đã lưu valid.csv  -> C:\Programming_Language\Machine_learning\lab4\data\processed\valid.csv ((76, 14))
+[13:22:12] [INFO]: Đã lưu test.csv   -> C:\Programming_Language\Machine_learning\lab4\data\processed\test.csv ((76, 14))
+[13:22:12] [INFO]: Đã lưu scaler.npz -> C:\Programming_Language\Machine_learning\lab4\models\save_model\scaler.npz
+[13:22:12] [INFO]: Hoàn tất tiền xử lý dữ liệu.
+[13:22:19] [INFO]: ============================================================
+[13:22:19] [INFO]: BẮT ĐẦU QUY TRÌNH KỸ NGHỆ ĐẶC TRƯNG (FEATURE ENGINEERING)
+[13:22:19] [INFO]: ============================================================
+[13:22:19] [INFO]: Đã tạo đặc trưng: RM2 (RM^2)
+[13:22:19] [INFO]: Đã tạo đặc trưng: LSTAT2 (LSTAT^2)
+[13:22:19] [INFO]: Đã tạo đặc trưng tương tác: RM_x_LSTAT (RM * LSTAT)
+[13:22:19] [INFO]: Đã tạo đặc trưng biến đổi log: LOG_DIS = log(1 + DIS)
+[13:22:19] [INFO]: Đã tạo đặc trưng biến đổi log: LOG_CRIM = log(1 + CRIM)
+[13:22:20] [INFO]: Đã lưu dữ liệu sau kỹ nghệ đặc trưng vào: C:\Programming_Language\Machine_learning\lab4\data\processed\cleaned_data.csv (506 dòng, 19 cột)
+[13:22:20] [INFO]: Danh sách đặc trưng: ['CRIM', 'ZN', 'INDUS', 'CHAS', 'NOX', 'RM', 'AGE', 'DIS', 'RAD', 'TAX', 'PTRATIO', 'B', 'LSTAT', 'RM2', 'LSTAT2', 'RM_x_LSTAT', 'LOG_DIS', 'LOG_CRIM', 'MEDV']

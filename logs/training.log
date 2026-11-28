@@ -1,0 +1,33 @@
+# Nhật ký huấn luyện mô hình (training.log)
+[13:20:10] [INFO]: =================================================================
+[13:20:10] [INFO]: BẮT ĐẦU HUẤN LUYỆN TOÀN BỘ 4 MÔ HÌNH HỒI QUY — BOSTON HOUSING
+[13:20:10] [INFO]: =================================================================
+[13:20:10] [WARNING]: Chưa có đầy đủ dữ liệu tại data/processed/. Đang tiến hành tiền xử lý...
+[13:22:39] [INFO]: =================================================================
+[13:22:39] [INFO]: BẮT ĐẦU HUẤN LUYỆN TOÀN BỘ 4 MÔ HÌNH HỒI QUY — BOSTON HOUSING
+[13:22:39] [INFO]: =================================================================
+[13:22:40] [INFO]: Kích thước tập huấn luyện : X_train=(354, 13), y_train=(354,)
+[13:22:40] [INFO]: Kích thước tập kiểm tra    : X_valid=(76, 13), y_valid=(76,)
+[13:22:40] [INFO]: Kích thước tập kiểm thử   : X_test=(76, 13), y_test=(76,)
+[13:22:40] [INFO]: 
+--- [1/4] Đang huấn luyện: Linear Regression (NumPy) ---
+[13:22:40] [INFO]: Linear Regression huấn luyện xong trong 32.07 ms | Test RMSE=3.7776, R2=0.7815
+[13:22:40] [INFO]: 
+--- [2/4] Đang huấn luyện: MLP Regressor (NumPy Adam) ---
+[13:22:40] [INFO]: MLP Regressor huấn luyện xong trong 0.41 s | Test RMSE=2.9247, R2=0.8690
+[13:22:40] [INFO]: 
+--- [3/4] Đang huấn luyện: Decision Tree (scikit-learn) ---
+[13:22:40] [INFO]: Decision Tree huấn luyện xong trong 21.72 ms | Test RMSE=2.6817, R2=0.8899
+[13:22:40] [INFO]: 
+--- [4/4] Đang huấn luyện: Random Forest (scikit-learn) ---
+[13:22:40] [INFO]: Random Forest huấn luyện xong trong 0.13 s | Test RMSE=2.4584, R2=0.9075
+[13:22:40] [INFO]: 
+=> Mô hình đạt hiệu năng tốt nhất: Random Forest (Test RMSE = 2.4584, R2 = 0.9075)
+[13:22:40] [INFO]: => Đã lưu best_model.pkl tại: C:\Programming_Language\Machine_learning\lab4\models\save_model\best_model.pkl
+[13:22:40] [INFO]: 
+Bảng tổng kết huấn luyện:
+            Model  Train_RMSE  Test_RMSE  Test_R2  Time_s
+Linear Regression      4.7183     3.7776   0.7815  0.0321
+              MLP      2.4616     2.9247   0.8690  0.4077
+    Decision Tree      2.8146     2.6817   0.8899  0.0217
+    Random Forest      1.8736     2.4584   0.9075  0.1269
